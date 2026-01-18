@@ -1,0 +1,100 @@
+<resources>
+    <!-- Existing strings -->
+    <string name="app_name">Shopping List</string>
+    <string name="login_title">Вход в систему</string>
+    <string name="register_title">Регистрация</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="register_button">Зарегистрироваться</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="have_account">Уже есть аккаунт?</string>
+    <string name="first_name">Имя</string>
+    <string name="last_name">Фамилия</string>
+    <string name="my_lists_title">Мои списки</string>
+    <string name="list_details_title">Детали списка</string>
+
+    <!-- New strings for lists screen -->
+    <string name="create_list">Создать список</string>
+    <string name="join_list">Присоединиться к списку</string>
+    <string name="list_name_hint">Название списка</string>
+    <string name="invite_code_hint">Код приглашения</string>
+    <string name="empty_lists_message">Пока нет списков для отображения</string>
+    <string name="create_first_list">Создайте первый список покупок</string>
+    <string name="no_lists_description">Нажмите "+" чтобы создать новый список или используйте код приглашения для присоединения к существующему списку</string>
+    <string name="items_completed">%1$d/%2$d выполнено</string>
+
+
+    <string name="no_lists_yet">У вас пока нет списков</string>
+    <string name="loading_error">Ошибка загрузки</string>
+    <string name="retry">Попробовать снова</string>
+    <string name="create_new_list">Создать новый список</string>
+    <string name="list_name">Название списка</string>
+    <string name="weekly_groceries">Продукты на неделю</string>
+    <string name="list_name_description">Название должно быть понятным для всех участников</string>
+    <string name="please_enter_list_name">Пожалуйста, введите название списка</string>
+    <string name="list_name_min_length">Название должно содержать не менее 3 символов</string>
+    <string name="create">Создать</string>
+    <string name="cancel">Отмена</string>
+    <string name="join_list_dialog">Присоединиться к списку</string>
+    <string name="invite_code">Код приглашения</string>
+    <string name="invite_code_description">Введите 8-значный код приглашения, полученный от владельца списка</string>
+    <string name="invite_code_length_error">Код приглашения должен состоять из 8 символов</string>
+    <string name="invalid_invite_code_chars">Код содержит недопустимые символы</string>
+    <string name="join">Присоединиться</string>
+    <string name="items">элементов</string>
+
+
+
+    <string name="loading_lists">Загрузка списков...</string>
+    <string name="delete_list">Удалить список</string>
+    <string name="delete_list_confirmation">Вы уверены, что хотите удалить этот список? Это действие нельзя отменить.</string>
+    <string name="leave_list">Выйти из списка</string>
+    <string name="leave_list_confirmation">Вы уверены, что хотите выйти из этого списка? Вы сможете присоединиться снова, если получите код приглашения.</string>
+    <string name="leave">Выйти</string>
+    <string name="list_details">Детали списка</string>
+    <string name="add_item">Добавить элемент</string>
+    <string name="loading_list">Загрузка списка...</string>
+    <string name="empty_list">Этот список пуст</string>
+    <string name="add_first_item">Добавьте первый элемент, чтобы начать планировать ваши покупки</string>
+    <string name="item_name">Название элемента</string>
+    <string name="milk">Молоко</string>
+    <string name="description">Описание</string>
+    <string name="two_liters">2 литра, 2.5% жирности</string>
+    <string name="description_help_text">Описание поможет вам запомнить детали покупки</string>
+    <string name="enter_item_name">Пожалуйста, введите название элемента</string>
+    <string name="add">Добавить</string>
+
+    <string name="refresh">Обновить</string>
+
+    <string name="delete">Удалить</string>
+    <string name="delete_item">Удалить элемент</string>
+    <string name="delete_item_confirmation">Вы уверены, что хотите удалить этот элемент?</string>
+
+    <string name="login">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="login_subtitle">Войдите в ваш аккаунт</string>
+    <string name="register_subtitle">Создайте ваш аккаунт</string>
+
+
+    <!-- Form Fields -->
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="enter_password">Введите пароль</string>
+
+    <string name="save">Сохранить</string>
+
+    <!-- Errors -->
+    <string name="error_network">Ошибка сети. Проверьте подключение к интернету.</string>
+    <string name="error_server">Ошибка сервера. Попробуйте позже.</string>
+    <string name="error_unknown">Неизвестная ошибка. Попробуйте позже.</string>
+
+
+    <string name="checked">Выполнено</string>
+    <string name="owner">Владелец</string>
+    <string name="back">Назад</string>
+
+    <string name="copied_to_clipboard">Скопировано в буфер обмена</string>
+    <string name="error_copying_to_clipboard">Ошибка при копировании в буфер обмена</string>
+
+</resources>
